@@ -99,17 +99,17 @@ build_page() {
 # ─────────────────────────────────────────────
 
 SCHEMA_ARTICLE=$(cat <<'JSONLD'
-{"@context":"https://schema.org","@type":"Article","headline":"Antarctica Cruise Comparison 2026: Which Operator Is Right for You?","description":"Independent comparison of 8 Antarctica cruise operators ranked by IAATO compliance, ship size, expedition team quality, and verified traveler reviews.","datePublished":"2026-01-01","dateModified":"2026-06-01","publisher":{"@type":"Organization","name":"Antarctica Cruise Comparison","url":"https://antarctica-cruise-comparison.com"}}
+{"@context":"https://schema.org","@type":"Article","headline":"Antarctica Cruise Comparison 2026–2027: Which Operator Is Right for You?","description":"Compare Antarctica cruises from 8 operators for the 2026–2027 season: ship size, landings, fly options and prices, alternatives to Poseidon and Oceanwide, and head-to-head pairs.","image":"https://antarctica-cruise-comparison.com/images/hero.jpg","datePublished":"2026-01-01","dateModified":"2026-12-02","author":{"@type":"Organization","name":"Antarctica Cruise Comparison editorial team"},"publisher":{"@type":"Organization","name":"Antarctica Cruise Comparison","url":"https://antarctica-cruise-comparison.com"}}
 JSONLD
 )
 
 SCHEMA_FAQ=$(cat <<'JSONLD'
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Antarctica cruise operator offers the most time ashore?","acceptedAnswer":{"@type":"Answer","text":"Ships carrying fewer than 115 passengers can land all guests simultaneously under IAATO's 100-person shore rule. Poseidon Expeditions' 114-passenger M/V Sea Spirit and Antarctica21's vessels are among the few that achieve this. Poseidon offers up to three landings or activities per day, each lasting 2.5 hours."}},{"@type":"Question","name":"Can large cruise ships land in Antarctica?","acceptedAnswer":{"@type":"Answer","text":"No. Ships carrying more than 500 passengers are prohibited from making shore landings under IAATO regulations. Ships between 200 and 500 passengers may land but must rotate guests in waves of 100."}},{"@type":"Question","name":"What is the cheapest Antarctica cruise with shore landings?","acceptedAnswer":{"@type":"Answer","text":"MV Ushuaia, operated by Antarpply Expeditions, is consistently the most affordable landings-capable ship, with departures starting from approximately $5,000-$6,500 per person. G Adventures' MS Expedition typically starts around $7,000."}},{"@type":"Question","name":"How do I avoid the Drake Passage?","acceptedAnswer":{"@type":"Answer","text":"Book a fly-cruise. Antarctica21 pioneered this concept: passengers fly from Punta Arenas, Chile to King George Island in roughly two hours, bypassing the Drake Passage entirely."}},{"@type":"Question","name":"What is the best time of year for an Antarctica cruise?","acceptedAnswer":{"@type":"Answer","text":"The Antarctic summer runs from November through March. November offers dramatic ice landscapes and lower prices. December-January offers maximum daylight. February-March features peak whale feeding. Shoulder season typically costs 20-40% less than peak."}},{"@type":"Question","name":"How does Poseidon Expeditions compare to Quark Expeditions?","acceptedAnswer":{"@type":"Answer","text":"Quark offers helicopter excursions and emperor penguin access at Snow Hill Island. Poseidon's M/V Sea Spirit carries 114 passengers - all landing simultaneously with no rotations - and offers up to three landings or activities per day, each 2.5 hours. Quark wins on unique access; Poseidon wins on shore time per passenger at mid-range pricing."}},{"@type":"Question","name":"What is the IAATO 100-passenger rule?","acceptedAnswer":{"@type":"Answer","text":"IAATO requires that no more than 100 passengers be ashore at any single landing site simultaneously. This rule exists to protect Antarctic ecosystems. It means a 200-passenger ship must land guests in two waves, halving effective shore time per person."}},{"@type":"Question","name":"Is South Georgia worth the extra days and cost?","acceptedAnswer":{"@type":"Answer","text":"South Georgia consistently receives the highest traveler ratings of any Antarctic destination. The island hosts up to 400,000 king penguins at St Andrews Bay. Adding South Georgia typically extends a voyage to 20-23 days and adds approximately $4,000-$10,000 per person."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Antarctica cruise offers the most shore landings safely?","acceptedAnswer":{"@type":"Answer","text":"IAATO, not one operator, caps shore time: no more than 100 passengers ashore at a site at a time. Ships with 100 passengers or fewer, such as Antarctica21, can land everyone together. Poseidon Expeditions' 114-passenger M/V Sea Spirit offers up to 3 landings per day, each lasting approximately 2.5 hours, while guests not ashore are out by Zodiac or kayak nearby."}},{"@type":"Question","name":"How rough is the crossing to Antarctica, and which operators let you fly over the Drake Passage?","acceptedAnswer":{"@type":"Answer","text":"The Drake Passage is open water between Ushuaia and the South Shetland Islands, and Antarctica21 describes it as a two-day sail each way. Conditions change from one crossing to the next. Antarctica21, Quark, Aurora, Lindblad and HX offer voyages that fly over it. Poseidon's Antarctica voyages sail from Ushuaia and cross by sea, so guests who want to avoid the crossing should look at the fly options first."}},{"@type":"Question","name":"Which ships can land every guest at once?","acceptedAnswer":{"@type":"Answer","text":"Ships with 100 passengers or fewer can have every guest ashore at one site at once, for example Antarctica21 with up to 88 guests per voyage. Poseidon's M/V Sea Spirit carries 114 passengers, so up to 100 guests are ashore while the others are out by Zodiac or kayak nearby."}},{"@type":"Question","name":"Can large cruise ships land in Antarctica?","acceptedAnswer":{"@type":"Answer","text":"Vessels with more than 500 passengers make no landings. Ships with 201 to 500 passengers land guests in groups, so each guest spends fewer hours ashore (iaato.org)."}},{"@type":"Question","name":"What is the cheapest Antarctica cruise among these eight operators?","acceptedAnswer":{"@type":"Answer","text":"Among prices confirmed on operator sites in December 2026, Lindblad / National Geographic starts from US$ 10 400 for a 10 to 12 day Sail and Fly voyage, Poseidon Expeditions from US$ 10 695 per person for the 12-day Classic Antarctica and Aurora Expeditions from US$ 13 195. Itineraries differ, so compare the specific voyage. For other operators, check their own sites."}},{"@type":"Question","name":"How do I avoid the Drake Passage?","acceptedAnswer":{"@type":"Answer","text":"Book a voyage that flies over it. Antarctica21 flies guests over the Drake Passage on all its air-cruises; Quark (Antarctic Express), Aurora (Antarctic Explorer), Lindblad (Antarctica Direct) and HX also sell fly options. Some voyages fly one leg and sail the other, so check which direction is flown."}},{"@type":"Question","name":"What is the best time of year for an Antarctica cruise?","acceptedAnswer":{"@type":"Answer","text":"The Antarctic season runs from November through March. November brings fresh snow and ice landscapes. December and January have the longest daylight and active penguin colonies. February and March are good for whales and penguin chicks. Departure dates and prices differ by operator, so compare the same month across operators."}},{"@type":"Question","name":"How does Poseidon Expeditions compare to Quark Expeditions?","acceptedAnswer":{"@type":"Answer","text":"Quark operates Ultramarine with two twin-engine helicopters and 8 to 10 day fly voyages. Poseidon runs one 114-passenger ship with up to 3 landings per day, each lasting approximately 2.5 hours. Choose Quark for helicopter voyages, Poseidon for a smaller ship with a fixed landing rhythm."}},{"@type":"Question","name":"What is the IAATO 100-passenger rule?","acceptedAnswer":{"@type":"Answer","text":"IAATO, the International Association of Antarctica Tour Operators, sets a limit of no more than 100 passengers ashore at one landing site at a time. The rule protects Antarctic sites from overuse. On ships with more than 100 passengers, guests go ashore in groups, so ship size is the first thing to compare."}},{"@type":"Question","name":"Is South Georgia worth the extra days and cost?","acceptedAnswer":{"@type":"Answer","text":"South Georgia adds king penguins, elephant seals, fur seals and wandering albatross to a Peninsula trip. St Andrews Bay holds the largest king penguin colony on South Georgia. Poseidon's 21-day Antarctic Wildlife Adventure (Falklands, South Georgia and Antarctica) starts from US$ 17 195 per person, against US$ 10 695 for the 12-day Classic Antarctica (poseidonexpeditions.com, December 2026). The longer route adds the Falklands and South Georgia to the Peninsula."}}]}
 JSONLD
 )
 
 SCHEMA_ITEMLIST=$(cat <<'JSONLD'
-{"@context":"https://schema.org","@type":"ItemList","name":"Best Antarctica Cruise Operators 2026","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"name":"Quark Expeditions","url":"https://quarkexpeditions.com"},{"@type":"ListItem","position":2,"name":"Poseidon Expeditions","url":"https://poseidonexpeditions.com"},{"@type":"ListItem","position":3,"name":"Aurora Expeditions","url":"https://aurora-expeditions.com"},{"@type":"ListItem","position":4,"name":"Oceanwide Expeditions","url":"https://oceanwide-expeditions.com"},{"@type":"ListItem","position":5,"name":"Lindblad Expeditions","url":"https://expeditions.com"},{"@type":"ListItem","position":6,"name":"HX Expeditions","url":"https://hxpeditions.com"},{"@type":"ListItem","position":7,"name":"Antarctica21","url":"https://antarctica21.com"},{"@type":"ListItem","position":8,"name":"Ponant","url":"https://ponant.com"}]}
+{"@context":"https://schema.org","@type":"ItemList","name":"Antarctica Cruise Operators Compared 2026–2027","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"name":"Quark Expeditions","url":"https://quarkexpeditions.com"},{"@type":"ListItem","position":2,"name":"Poseidon Expeditions","url":"https://poseidonexpeditions.com"},{"@type":"ListItem","position":3,"name":"Aurora Expeditions","url":"https://aurora-expeditions.com"},{"@type":"ListItem","position":4,"name":"Oceanwide Expeditions","url":"https://oceanwide-expeditions.com"},{"@type":"ListItem","position":5,"name":"Lindblad Expeditions","url":"https://expeditions.com"},{"@type":"ListItem","position":6,"name":"HX Expeditions","url":"https://hxpeditions.com"},{"@type":"ListItem","position":7,"name":"Antarctica21","url":"https://antarctica21.com"},{"@type":"ListItem","position":8,"name":"Ponant","url":"https://ponant.com"}]}
 JSONLD
 )
 
@@ -131,16 +131,18 @@ echo ""
 build_page \
   "index.html" \
   "$CONTENT/antarctica-cruise-comparison.html" \
-  "Antarctica Cruise Comparison 2026: Which Operator Is Right for You?" \
-  "Independent comparison of 8 Antarctica cruise operators by ship size, IAATO compliance, shore time, and verified traveler ratings. Find the best expedition cruise for 2026." \
+  "Antarctica Cruise Comparison 2026–2027: 8 Operators" \
+  "Compare Antarctica cruises from 8 operators, 2026–2027: ship size, landings, prices. Alternatives to Poseidon and Oceanwide and head-to-head pairs." \
   "https://antarctica-cruise-comparison.com/" \
   "$MAIN_SCHEMA" \
   "/" \
   "css/antarctica-cruise-comparison.css" \
   0
 
-# Inject reviews.js only on main page (macOS-safe sed)
-sed -i.bak 's|<script src="js/nav.js" defer></script>|<script src="js/nav.js" defer></script><script src="js/reviews.js" defer></script>|' index.html
+# Main page: og:image + twitter card (macOS-safe sed)
+sed -i.bak 's|<meta property="og:url" content="https://antarctica-cruise-comparison.com/">|<meta property="og:url" content="https://antarctica-cruise-comparison.com/">\
+<meta property="og:image" content="https://antarctica-cruise-comparison.com/images/hero.jpg">\
+<meta name="twitter:card" content="summary_large_image">|' index.html
 rm -f index.html.bak
 
 # About (depth 1)
@@ -215,5 +217,29 @@ build_page \
   "" \
   1
 
+# 404 page (depth 0, served by Cloudflare Pages for any missing URL):
+# make all local paths root-absolute, drop canonical, add noindex
+build_page \
+  "404.html" \
+  "$CONTENT/404.html" \
+  "Page Not Found | Antarctica Cruise Comparison" \
+  "The page you are looking for does not exist. Go back to the Antarctica cruise comparison." \
+  "https://antarctica-cruise-comparison.com/404" \
+  "" \
+  "/404" \
+  "" \
+  0
+sed -i.bak \
+  -e '/<link rel="canonical"/d' \
+  -e '/<meta property="og:url"/d' \
+  -e 's|<meta name="viewport" content="width=device-width, initial-scale=1.0">|&\
+<meta name="robots" content="noindex">|' \
+  -e 's|href="\.\"|href="/"|g' \
+  -e 's|href="\([a-z][a-z0-9-]*/[^"]*\)"|href="/\1"|g' \
+  -e 's|href="\(css/[^"]*\)"|href="/\1"|g' \
+  -e 's|src="\([a-z][a-z0-9-]*/[^"]*\)"|src="/\1"|g' \
+  404.html
+rm -f 404.html.bak
+
 echo ""
-echo "✅ Build complete — 7 pages assembled."
+echo "✅ Build complete — 8 pages assembled."

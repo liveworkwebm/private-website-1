@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 600" width="1160" height="600" role="img">
+<title>Head-to-head: Quark vs Aurora, Quark vs Oceanwide, Aurora vs Lindblad</title>
+<defs><linearGradient id="hd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1F3A"/><stop offset="1" stop-color="#163A6B"/></linearGradient></defs>
+<rect width="1160" height="600" fill="#FEFEFE"/>
+<text x="24" y="38" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#0B1F3A">Head-to-head: three operator pairs, five criteria</text>
+<text x="24" y="62" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7A98B0">Lowest advertised prices confirmed on operator sites, December 2026. Prices are not like-for-like.</text>
+<rect x="24" y="84" width="360" height="496" rx="12" fill="#F0F7FB" stroke="#DFE8EF"/>
+<rect x="24" y="84" width="360" height="52" rx="12" fill="url(#hd)"/><rect x="24" y="124" width="360" height="12" fill="#12305A"/>
+<text x="114.0" y="117" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#fff">Quark</text>
+<text x="204.0" y="116" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6FC4DA">vs</text>
+<text x="294.0" y="117" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#fff">Aurora</text>
+<line x1="204.0" y1="148" x2="204.0" y2="568" stroke="#DFE8EF"/>
+<text x="204.0" y="168" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">SHIP SIZE</text>
+<text x="114.0" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">138 to 199</text>
+<text x="114.0" y="210" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">passengers</text>
+<text x="294.0" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Up to 130 on</text>
+<text x="294.0" y="210" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">expeditions</text>
+<line x1="38" y1="236" x2="370" y2="236" stroke="#E3ECF2"/>
+<text x="204.0" y="256" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">LANDINGS AND EXCURSIONS</text>
+<text x="114.0" y="280" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Two helicopters on</text>
+<text x="114.0" y="298" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Ultramarine</text>
+<text x="294.0" y="280" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">2 to 3 excursions</text>
+<text x="294.0" y="298" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">per day</text>
+<line x1="38" y1="324" x2="370" y2="324" stroke="#E3ECF2"/>
+<text x="204.0" y="344" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">ACTIVITIES</text>
+<text x="114.0" y="368" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Adventure options</text>
+<text x="114.0" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">by voyage</text>
+<text x="294.0" y="368" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Kayaking, snorkelling,</text>
+<text x="294.0" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">paddling</text>
+<line x1="38" y1="412" x2="370" y2="412" stroke="#E3ECF2"/>
+<text x="204.0" y="432" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">FLY THE DRAKE PASSAGE</text>
+<text x="114.0" y="456" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Yes, 8 to 10 days</text>
+<text x="294.0" y="456" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Yes, Antarctic Explorer</text>
+<line x1="38" y1="500" x2="370" y2="500" stroke="#E3ECF2"/>
+<text x="204.0" y="520" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">PRICE</text>
+<text x="114.0" y="544" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">See operator site</text>
+<text x="294.0" y="544" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#C8943A">From US$ 13 195</text>
+<rect x="404" y="84" width="360" height="496" rx="12" fill="#F0F7FB" stroke="#DFE8EF"/>
+<rect x="404" y="84" width="360" height="52" rx="12" fill="url(#hd)"/><rect x="404" y="124" width="360" height="12" fill="#12305A"/>
+<text x="494.0" y="117" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#fff">Quark</text>
+<text x="584.0" y="116" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6FC4DA">vs</text>
+<text x="674.0" y="117" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#fff">Oceanwide</text>
+<line x1="584.0" y1="148" x2="584.0" y2="568" stroke="#DFE8EF"/>
+<text x="584.0" y="168" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">SHIP SIZE</text>
+<text x="494.0" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">138 to 199</text>
+<text x="494.0" y="210" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">passengers</text>
+<text x="674.0" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">108 (Ortelius) to</text>
+<text x="674.0" y="210" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">170 (Hondius)</text>
+<line x1="418" y1="236" x2="750" y2="236" stroke="#E3ECF2"/>
+<text x="584.0" y="256" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">LANDINGS AND EXCURSIONS</text>
+<text x="494.0" y="280" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Helicopters on</text>
+<text x="494.0" y="298" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Ultramarine</text>
+<text x="674.0" y="280" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Helicopters on Ortelius,</text>
+<text x="674.0" y="298" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Weddell Sea voyages</text>
+<line x1="418" y1="324" x2="750" y2="324" stroke="#E3ECF2"/>
+<text x="584.0" y="344" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">ACTIVITIES</text>
+<text x="494.0" y="368" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Several options</text>
+<text x="494.0" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">sold as extras</text>
+<text x="674.0" y="368" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Free on Basecamp</text>
+<text x="674.0" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">voyages</text>
+<line x1="418" y1="412" x2="750" y2="412" stroke="#E3ECF2"/>
+<text x="584.0" y="432" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">FLY THE DRAKE PASSAGE</text>
+<text x="494.0" y="456" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Yes, 8 to 10 days</text>
+<text x="674.0" y="456" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Not listed</text>
+<line x1="418" y1="500" x2="750" y2="500" stroke="#E3ECF2"/>
+<text x="584.0" y="520" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">PRICE</text>
+<text x="494.0" y="544" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">See operator site</text>
+<text x="674.0" y="544" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">See operator site</text>
+<rect x="784" y="84" width="360" height="496" rx="12" fill="#F0F7FB" stroke="#DFE8EF"/>
+<rect x="784" y="84" width="360" height="52" rx="12" fill="url(#hd)"/><rect x="784" y="124" width="360" height="12" fill="#12305A"/>
+<text x="874.0" y="117" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#fff">Aurora</text>
+<text x="964.0" y="116" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6FC4DA">vs</text>
+<text x="1054.0" y="117" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#fff">Lindblad</text>
+<line x1="964.0" y1="148" x2="964.0" y2="568" stroke="#DFE8EF"/>
+<text x="964.0" y="168" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">SHIP SIZE</text>
+<text x="874.0" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Up to 130 on</text>
+<text x="874.0" y="210" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">expeditions</text>
+<text x="1054.0" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">102 to 148</text>
+<text x="1054.0" y="210" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">passengers</text>
+<line x1="798" y1="236" x2="1130" y2="236" stroke="#E3ECF2"/>
+<text x="964.0" y="256" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">LANDINGS AND EXCURSIONS</text>
+<text x="874.0" y="280" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">2 to 3 excursions</text>
+<text x="874.0" y="298" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">per day</text>
+<text x="1054.0" y="280" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">See operator site</text>
+<line x1="798" y1="324" x2="1130" y2="324" stroke="#E3ECF2"/>
+<text x="964.0" y="344" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">ACTIVITIES</text>
+<text x="874.0" y="368" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Kayaking, snorkelling,</text>
+<text x="874.0" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">paddling</text>
+<text x="1054.0" y="368" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Zodiac, kayaking,</text>
+<text x="1054.0" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">hiking programs</text>
+<line x1="798" y1="412" x2="1130" y2="412" stroke="#E3ECF2"/>
+<text x="964.0" y="432" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">FLY THE DRAKE PASSAGE</text>
+<text x="874.0" y="456" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Yes, Antarctic Explorer</text>
+<text x="1054.0" y="456" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0B1F3A">Yes, Antarctica Direct</text>
+<line x1="798" y1="500" x2="1130" y2="500" stroke="#E3ECF2"/>
+<text x="964.0" y="520" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7A98B0">PRICE</text>
+<text x="874.0" y="544" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#C8943A">From US$ 13 195</text>
+<text x="1054.0" y="544" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#C8943A">From US$ 10 400</text>
+</svg>

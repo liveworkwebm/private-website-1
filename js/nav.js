@@ -16,7 +16,7 @@ document.addEventListener('click', (e) => {
 });
 
 // Editorial last-updated date (update manually when content changes)
-const LAST_UPDATED = 'June 2026';
+const LAST_UPDATED = 'December 2026';
 document.querySelectorAll('#last-updated').forEach(el => { el.textContent = LAST_UPDATED; });
 
 // Footer copyright year — dynamic
