@@ -144,6 +144,9 @@ sed -i.bak 's|<meta property="og:url" content="https://antarctica-cruise-compari
 <meta property="og:image" content="https://antarctica-cruise-comparison.com/images/hero.jpg">\
 <meta name="twitter:card" content="summary_large_image">|' index.html
 rm -f index.html.bak
+# Inject reviews.js only on main page (live Google Places ratings and reviews)
+sed -i.bak 's|<script src="js/nav.js" defer></script>|<script src="js/nav.js" defer></script><script src="js/reviews.js" defer></script>|' index.html
+rm -f index.html.bak
 
 # About (depth 1)
 build_page \
